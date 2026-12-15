@@ -1,24 +1,31 @@
-# Shaik Mohammad Azlan Ahmed
+# Azlan
 
-Third-year B.Tech, Computer Science (AI & ML), G. Pulla Reddy Engineering College, Kurnool. Class of 2028.
-Open to Summer 2027 internships in software engineering and applied ML.
+Third-year B.Tech student (CSE, AI & ML) at G. Pulla Reddy Engineering College, Kurnool. Class of 2028. I'm looking for a Summer 2027 internship in backend or applied ML work.
 
-## Projects
+Three things to look at first.
 
-**[FraudShield](https://github.com/azlanabyssal-cloud/fraudshield)** ([live](https://azlanabyssal-cloud.github.io/fraudshield/)): scam checker and first-hour guide for India.
-Paste a message, link or QR screenshot; it names the scam type, quotes the words that matched, and says what to do next. All checks run in the browser, so nothing is sent to a server. JavaScript, a PostgreSQL schema for labelling real messages, 563 tests. Started as my college Community Service Project in Kurnool. It makes no accuracy claim on real scam messages yet, because that labelled set doesn't exist.
+### FraudShield
 
-**[CarePilot](https://github.com/azlanabyssal-cloud/carepilot)**: health triage and referral backend for Kurnool district (a triage aid, not a diagnostic tool).
-Python, FastAPI, four steps (intake, LLM triage, guideline check, referral), red-flag rules that send emergencies straight to "get care now", about 380 pytest tests, Docker. Built with AI assistance (Claude Code). Not deployed yet.
+A scam checker for India. Paste a message, a link or a screenshot of a QR code. It points at the words that gave the scam away and tells you what to do in the first hour. It runs in the browser, so what you paste stays on your phone.
 
-**[Python projects](https://github.com/azlanabyssal-cloud/python-projects)**: what I built while learning Python: graph algorithms (BFS, DFS, Dijkstra), a maze generator and solver, a linked list and other structures from scratch, a sorting race, an aptitude quiz.
+I started it after eight weeks of going door to door in Balaji Nagar, Kurnool, talking to people about fraud. The README says what I measured and what I haven't been able to measure yet.
 
-## Skills
+[Try it](https://azlanabyssal-cloud.github.io/fraudshield/) · [Code](https://github.com/azlanabyssal-cloud/fraudshield)
 
-Python, JavaScript, SQL (PostgreSQL), FastAPI, pytest, Docker, Git
+### CarePilot
 
-## Certificates
-- Google IT Automation with Python (Coursera)
-- AWS Cloud Technical Essentials (Coursera course)
+Symptoms go in and one of three answers comes out: look after yourself at home, go to this named clinic, or get emergency care now. When the system is unsure it moves the answer up a level, never down. Python and FastAPI. It's a prototype, not deployed, and not a diagnostic tool.
+
+[Code](https://github.com/azlanabyssal-cloud/carepilot)
+
+### Azlan's Abyss
+
+An endless runner for phones with a single control, written without a game engine (React, TypeScript, Canvas). Most of the time went into making the physics feel right.
+
+[Code](https://github.com/azlanabyssal-cloud/azlans-abyss)
+
+### Older work
+
+Study sites for NEET and AP TET students, a to-do app you can install on a phone, and my first Python programs. They're in the repository list. The smallest early ones are archived.
 
 [LinkedIn](https://www.linkedin.com/in/shaik-mohammad-azlan-ahmed-5a50b8407/)
