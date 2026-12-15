@@ -20,7 +20,7 @@ Symptoms go in and one of three answers comes out: look after yourself at home, 
 
 ### Azlan's Abyss
 
-An endless runner for phones with a single control, written without a game engine (React, TypeScript, Canvas). Most of the time went into making the physics feel right.
+An endless runner for phones with a single control, written without a game engine (React, TypeScript, Canvas).
 
 [Code](https://github.com/azlanabyssal-cloud/azlans-abyss)
 
